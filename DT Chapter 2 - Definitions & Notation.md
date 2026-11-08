@@ -14,7 +14,8 @@ The current working section order is:
 - 2.6 Codefinition
 - 2.7 Simultaneous and equal consideration
 - 2.8 Nesting and descriptive structure
-- 2.9 Bridge to Chapter 3
+- 2.9 Thinks
+- 2.10 Bridge to Chapter 3
 
 ## 2.1 Description as Contrast
 
@@ -136,6 +137,10 @@ Codefinition therefore expresses a basic principle of DT: description is relatio
 
 If a thing is defined through a context of contrasts, then its defining descriptions must be considered together. DT refers to this as simultaneous and equal consideration.
 
+Simultaneous consideration means that the context is considered as a whole. If a picture includes a horse, then the horse belongs to the picture being described. Leaving it out would mean describing a different picture. This does not mean that every detail must be named each time the picture is described; it means that the elements belonging to the context are considered as parts of that whole.
+
+Equal consideration concerns whether one possibility is favored over another within that context. If you randomly select one of the twelve inches marked on a ruler, and the selection method does not favor any particular inch, each inch has an equal chance of being selected. The same principle applies to descriptions: if one is randomly selected from the possible descriptions in a context, and neither the context nor the selection method favors one over another, each is equally likely to be selected.
+
 The point of this principle is not that every possible detail must always be stated, but that the relevant defining contrasts of a thing belong to the same descriptive act. A thing is not adequately defined by isolating one contrast and ignoring the others that make it what it is within the active context.
 
 For example, if a chair is being described through a context that includes a seat, a backrest, and legs, then those descriptions must be considered together in order to preserve the integrity of the description. If one of those relevant contrasts is removed, the thing being described may change.
@@ -164,7 +169,28 @@ This can be read as a structured description rather than a single flat contrast.
 
 Descriptive structure therefore shows that contexts are composed of descriptions, and that descriptions are themselves composed of further descriptions. This is one of the strengths of DT: the same descriptive logic can be used to represent both simple contrasts and more complex internal structure without changing its basic form.
 
-## 2.9 Bridge to Chapter 3
+## 2.9 Thinks
+
+A Thing is theoretically composed of descriptions, and each description is a contrast between Things. This raises a question about the structure of the theory: if the Things in a description can themselves be described through further contrasts, what does this recursive structure ultimately consist of?
+
+Consider a description `(a) > (b)`. Suppose `(a)` is composed of `(c) > (d)`, while `(b)` is composed of `(e) > (f)`. The original description can then be expanded:
+
+```
+(a) > (b)
+((c) > (d)) > ((e) > (f))
+```
+
+This expansion shows the internal descriptive structure of the Things in the original contrast. The same operation can be repeated: `(c)`, `(d)`, `(e)`, and `(f)` may each be described through further contrasts. The process continues without reaching a final, finite Thing that stands outside descriptive structure.
+
+A Think is the theoretical unit at the limit of this recursive decomposition: pure contrast without an associated context. It is not an ordinary Thing within a context, nor a smallest observable object at the end of a finite chain. It names what the theory approaches when the contextual structure is followed without end.
+
+Things are therefore theoretically composed of Thinks. The Think also gives the theory’s account of what the symbol `>` means at that limit: contrast considered apart from any particular context of Things.
+
+Think and Flow address different parts of Description Theory. Think concerns the theoretical composition of Things and the meaning of pure contrast. Flow concerns how asymmetry within an associated context directs foreground and background. Flow does not produce Think, and Think does not explain Flow.
+
+[[DT Notes 3.4]]
+
+## 2.10 Bridge to Chapter 3
 
 ### Canonical Base Draft
 
@@ -190,4 +216,4 @@ The next step is to take these sections one by one and merge them into a canonic
 | **2.6 — Codefinition** | **Small clarification.** | The central idea fits: foreground and background mutually define their roles within a contrast. It should be clear that one particular contrast does not define either Thing in every context; the same Things can participate in other descriptions. |
 | **2.7 — Simultaneous and Equal Consideration** | **Yes.** | The current wording emphasizes considering descriptions together, but doesn’t state the equal-probability principle. In a context such as “I am eating dinner,” absent other information such as personal preferences, possible descriptions like pasta, pizza, noodles, and beans have equal probability if one is randomly drawn. All remain available in the whole context. That equal baseline is essential: Flow must arise from the context’s structure, not from an outside reason that already favors one description. |
 | **2.8 — Descriptive Structure** | **Yes.** | The section mentions nested structure, but the clarified meaning is more specific: a Thing is a context/container of descriptions, and each description is itself a contrast between Things that are also containers of descriptions. The button description is within the shirt’s context; the shirt description is within the man’s context. In that example, `~Shirt` means the man’s parts not occupied by the shirt—pants, socks, shoes, hair, face, and so on. The written nesting expresses that containment structure. |
-| **2.9 — Bridge to Chapter 3** | **Yes, modestly.** | “Sufficiently complex” should point to structure beyond the basic `(x) > (~x)` form. Uneven descriptive contexts allow emergent behavior. The bridge can raise the question Flow addresses while making clear that Flow develops from the structure, rather than being an outside principle imposed on it. |
+| **2.10 — Bridge to Chapter 3** | **Yes, modestly.** | “Sufficiently complex” should point to structure beyond the basic `(x) > (~x)` form. Uneven descriptive contexts allow emergent behavior. The bridge can raise the question Flow addresses while making clear that Flow develops from the structure, rather than being an outside principle imposed on it. |
