@@ -24,6 +24,8 @@ This is the starting point, not yet the full conclusion of the theory. DT develo
 
 ## 1.3 What DT Means by Description
 
+A description is not limited to words. A description is any form or structure that indicates or presents something by making it distinguishable in a context. A statement, measurement, picture, word, or phrase may therefore describe. What a description must distinguish, and how much detail is sufficient, depends on its context.
+
 In DT, a description is not just a sentence in language. A description is any act or structure in which one thing is indicated relative to what it is not.
 
 At the most basic level, DT treats description as contrast between a foreground and a background. Later chapters introduce the formal notation used to express this relation more precisely.
@@ -45,6 +47,8 @@ One of DT's central commitments is that a thing is not defined in isolation. A t
 This means that definition is relational. To define a tree, for example, is not to uncover a hidden inner essence apart from all relation. It is to give an account of the structured differences that make the tree this thing rather than something else: its shape, position, material qualities, boundaries, relations to surrounding elements, and so on. These descriptions can be elaborated further into sub-descriptions, and those into further sub-descriptions again.
 
 DT treats this decomposition as indefinite. A practical stopping point in description does not mean contrast has disappeared. It only means the current descriptive context has reached a limit in what it has specified.
+
+<span style="color: blue">This section makes a substantive claim about things being relationally defined, which Chapter two also develops.</span>
 
 ## 1.5 What Description Theory Is Claiming
 

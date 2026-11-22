@@ -1,0 +1,99 @@
+
+<span style="color: blue">A model of sensory registration. It asks how a physical distinction becomes available to a sensing organism: physical difference → receptor interaction → bodily context → sensory distinction → subjective quality. Its role is to bridge the constructions in Chapter 4 to sensation. It need not, by itself, explain the whole of consciousness or the sense of self.</span>
+
+# Chapter 5 — Physical Contexts and Subjective Qualities
+
+## Working Outline
+
+**Chapter purpose:** Bridge the account of describable physical objects in Chapter 4 to sensory qualities. Show how physical differences are registered through the five senses and become associated with subjective qualities, without assuming that representing a sensation fully explains its subjective character.
+
+### 5.1 From physical objects to sensing
+- Summarize what the earlier account establishes about describing physical objects and contexts.
+- Introduce the gap: describing a physical object is not yet explaining how it is sensed.
+- State the chapter’s question: how do physical differences become sensory registrations and experienced qualities?
+
+### 5.2 A common pattern for sensory registration
+- Establish a proposed sequence: **physical difference → receptor interaction → activation within a bodily context → sensory distinction → subjective quality**.
+- Clarify what each step means in DT.
+- Identify which links require evidence and argument; do not treat the sequence itself as proof of the bridge.
+
+### 5.3 Vision: from receptor activity to color
+- Describe the physical context relevant to vision and the receptors involved.
+- Explain how receptor activity may be associated with color distinctions.
+- Connect this account to Chapter 4’s Tone, Hue, and Saturation model.
+- Keep the physiological account distinct from the artistic color model; don’t assume a direct one-to-one mapping or that Chapter 4’s model is the physiological basis.
+
+### 5.4 Touch: registering contact in a descriptive context
+- Describe how physical contact is registered through receptors and placed within a tactile context.
+- Examine how contrasts in that context support distinctions such as texture, pressure, or temperature.
+- Clarify what this chapter includes under “touch” and how it treats closely related bodily sensations.
+
+### 5.5 Hearing: from physical sound to auditory quality
+- Trace a sound’s physical conditions through receptor response to auditory distinctions and their experienced qualities.
+- Use selected contrasts to show how an auditory description depends on context.
+- Support the physiological steps with research.
+
+### 5.6 Smell: from chemical conditions to olfactory quality
+- Trace relevant chemical conditions through receptor response to distinctions among smells and their experienced qualities.
+- Show how the surrounding context enters the description, rather than treating receptor response as a standalone smell.
+- Identify the evidence needed for the proposed association.
+
+### 5.7 Taste: from chemical conditions to gustatory quality
+- Trace relevant chemical conditions through receptor response to taste distinctions and their experienced qualities.
+- Clarify what the chapter counts as taste and how it relates to the other sensory descriptions.
+- Support the proposed physical-to-experiential links with research.
+
+### 5.8 Why organize these as five senses?
+- Give the criterion for treating sight, touch, hearing, smell, and taste as five sensory channels.
+- Explain why this grouping is useful for the chapter’s argument.
+- Clarify whether the five are meant as an exhaustive list or as the scope of this account; address other bodily sensations rather than silently excluding them.
+
+### 5.9 The physical-to-subjective bridge
+- Bring the five cases together and state the argument explicitly:
+  1. Physical objects and their differences can be described.
+  2. Receptor activity is part of the physical context of an organism.
+  3. The activity is registered as sensory distinctions within a context.
+  4. Those distinctions are associated with experienced qualities.
+  5. DT explains how these stages relate through structured differences and contexts.
+- Distinguish **describing the conditions of a sensation** from **explaining why it is subjectively experienced**. Make clear what the chapter actually establishes.
+
+### 5.10 Limits and transition to Chapter 6
+- Summarize what the five-sense account establishes and what remains open.
+- Keep mind as the sixth sense, and the sense of self as an aggregate, for Chapter 6.
+- Transition from sensory qualities to the organization of experience, mind, and self.
+
+> **Agent suggested:** This chapter follows the spatial and temporal construction. The receptor-activation-to-color and color-to-quality bridge is a placement slot for later development; it is not present as developed prose in the current Chapters 5–7.
+
+## Agent suggested: Receptor activations in context — content to be developed
+
+## Agent suggested: From receptor activation to color and subjective qualities — content to be developed
+
+> **Agent suggested:** The existing perception material below is placed after that bridge as a candidate application. Its stronger consciousness and no-self statements are retained for review, not endorsed as proven here.
+
+> **Agent suggested:** Place after the physical-quality bridge as source material about perception, sensations, and thoughts.
+
+<!-- BEGIN SOURCE BLOCK: ch5_perception -->
+````markdown
+- **5.3 Modeling Consciousness and Perception**
+    
+    - **Subjective Experiences**:
+        
+        - Applying DT to perceptions, thoughts, and sensations.
+            
+        - Emphasize that these are momentary descriptions within a broader context.
+            
+    - **Perception as Contrast Recognition**:
+        
+        - Exploring how perception arises from contrasts within contexts.
+            
+        - Reinforce that awareness itself is not an underlying actor but a process that emerges from contextual contrasts.
+            
+    - **Examples**:
+        
+        - Illustrations of DT modeling mental states or sensory experiences.
+            
+        - Demonstrate how different aggregates like sensation, perception, and consciousness can be understood through DT as contrasts without an independent self.
+            
+````
+<!-- END SOURCE BLOCK: ch5_perception -->
+

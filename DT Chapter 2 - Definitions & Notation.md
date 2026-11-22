@@ -113,13 +113,13 @@ For this reason, DT treats complete definition and indefinite decomposition as c
 
 ## 2.6 Codefinition
 
-### Canonical Base Draft
+DT holds that a description defines not only its foreground, but also the background relative to which that foreground is distinguished. This relation between foreground and background is called **codefinition**.
 
-DT holds that a description does not define only its foreground. It also defines the background relative to which that foreground appears. This principle is called codefinition.
+Codefinition describes how the foreground/background division helps constitute the context of a particular description. Consider a picture as a context being described. Suppose a horse is distinguished as the foreground against the rest of the picture as its background. The picture-context in this description is not simply an independently defined horse plus an independently defined setting, with a relation added afterward. The foreground identifies what is being distinguished in this division; the background identifies what that foreground is distinguished against. Together, these sides and their relation give the picture its organization in this context.
 
-Codefinition means that foreground and background are not independent elements accidentally placed together. Each helps define the other through contrast. A foreground is what it is by not being its background, and the background is what it is by not being that foreground.
+Each side therefore depends on the other **for its role in this particular description**. The horse considered alone does not specify this foreground/background relation in this picture. And the background understood as what surrounds or contrasts with the horse is defined in relation to that horse. The division makes them complementary parts of one described context. If the horse is excluded from the picture-context being considered, the result is a different context—not the same context with one of its parts merely left unmentioned.
 
-This is why a thing cannot be described in isolation. To describe anything is already to place it in a contrastive relation. The definition of the thing depends on that relation, not on the thing taken alone.
+This is the mutuality in codefinition: each side has its role in relation to the other, and together they make up the contrast through which the context is defined. “The whole context” means the whole context at issue in that description, not an exhaustive account of every detail or every possible description of the image.
 
 Examples of codefinition include:
 
@@ -127,9 +127,11 @@ Examples of codefinition include:
 - `(Light) > (Dark)`
 - `(Figure) > (Ground)`
 
-In each case, neither side is fully meaningful on its own within the description. The foreground is understood through its contrast with the background, and the background is understood as that against which the foreground stands out.
+Within each contrast, each side is understood in relation to the other. This does not mean that either Thing can have no descriptions apart from this particular contrast; it means that its role in this description depends on the relation.
 
-Codefinition therefore expresses a basic principle of DT: description is relational all the way through. What is in focus and what it is contrasted against are not separately complete units brought together afterward. They are mutually defining elements within the same descriptive act.
+Nor does this mutual relation require the foreground and background to have equal internal structure or require the same amount of detail to describe them. One side may contain many internal distinctions while the other is treated as a single field in the active context. They remain complementary sides of the same division even when their structures differ.
+
+Codefinition therefore expresses a basic principle of DT: description is relational throughout. Foreground and background are not separately complete units brought together afterward; their division constitutes the context as described.
 
 ## 2.7 Simultaneous and Equal Consideration
 

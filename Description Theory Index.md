@@ -1,25 +1,31 @@
-## Outline
+# Principia Descriptionis — Provisional Two-Part Index
+
+## Part I — Homo Sapien
+
+> **Agent suggested:** Human-facing argument.
 
 [[Description Theory Abstract]]
 
-[[Description Theory Chapter 1 - Introduction & Overview]]
+[[DT Chapter 1 - Introduction & Overview]]
 
-[[Description Theory Chapter 2 - Definitions & Notation]]
+[[DT Chapter 2 - Definitions & Notation]]
 
-[[Description Theory Chapter 3 - Flow & Thinks]]
+[[DT Chapter 3 - Flow]]
 
-[[Description Theory Chapter 4  - Space, Tone, Hue, Saturation, Images]]
+[[DT Chapter 4  - Space, Tone, Hue, Saturation, Images]]
 
-[[Description Theory Chapter 5 - Self & Consciousness]]
+[[DT Chapter 5 - Physical to Subjective Qualities]]
 
-[[Description Theory Chapter 6 - Reality]]
+[[DT Chapter 6 - Experience and Self]]
 
-[[Description Theory Chapter 7 - Probability]]
+[[DT Chapter 7 - The Principle of the Moment]]
 
-[[Description theory Chapter 8 - Quantum Model]]
+## Part II — Homo Deus
 
-[[Description Theory Chapter 9]]
+> **Agent suggested:** Dry AI reference; not human-facing prose.
 
-[[Description Theory Chapter 10]]
+[[Part II - Homo Deus/AI Reference Index]]
+
+## Agent suggested: Unassigned archive reference
 
 [[archive/Chapter 9 - alternative draft]]
