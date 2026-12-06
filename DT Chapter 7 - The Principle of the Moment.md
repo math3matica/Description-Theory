@@ -3,6 +3,48 @@
 
 I’d call that a general theory of describability or knowability within DT’s scope, rather than a physical “theory of everything.” One important boundary to establish in Chapter 7: contrast may be a necessary condition for identifying or knowing something, but the argument should say whether DT also claims to explain truth, justification, and reliable access—or whether those lie beyond its intended scope.</span>
 
+## Proposed Outline:
+
+### 7.1 The guiding claim and the chapter’s scope
+
+Open with the claim that a moment is what it is because it is not any other moment. Explain that this is a proposition to be developed, not a conclusion already proved. State the intended scope: an account of the contrastive conditions for describing or knowing a moment—not a physical theory of everything.
+
+### 7.2 What “moment” and “not any other” mean
+
+Define whether “moment” means a temporal instant, an experienced moment, or a context considered at a particular point in time. Then specify what counts as its relevant “not-this”: a preceding moment, other possible moments, the surrounding context, or some combination. This will prevent the principle from becoming only a restatement that moments occur in sequence.
+
+### 7.3 The descriptive foundation: a thing in its context
+
+Briefly gather only the Chapter 1–3 ideas needed for the argument: description requires contrast; a Thing is a context of descriptions; foreground and background have roles within a particular contrast; and context determines what counts as the relevant background. Avoid recapitulating all of Flow or using it as a shortcut to conclusions it does not establish.
+
+### 7.4 The cup: how the outside participates in definition
+
+Use the cup to make the claim concrete. Distinguish its inside, its boundary, and the relevant outside context, and show how those descriptions work together to make “inside” and “outside” intelligible in the case at hand.
+
+Here, “as much as” should be explained precisely. If it means both sides are necessary to this descriptive relation, say so; it need not mean that they have equal complexity, equal detail, or equal physical importance. Also specify which “outside” is meant: the cup’s exterior surface, the space surrounding it, or a wider background. In DT, `~x` is the relevant background in a particular context, not an automatic name for everything in existence that is not `x`.
+
+### 7.5 Apply the principle to a temporal moment
+
+Use the temporal model from Chapter 4 and the experience model proposed in Chapter 6 to examine a moment against other moments. Show how a present description is distinguished from what came before or could otherwise be the case, while preserving the difference between temporal succession and spatial contrast.
+
+A concrete experience could help here, but the chapter should mark which parts are supplied by Chapter 5’s proposed sensory model and Chapter 6’s proposed experience/self model, rather than treating those outlines as completed evidence.
+
+### 7.6 State the Principle of the Moment
+
+Draw the argument together: a moment described or known as _this_ moment is distinguished within a context; its identity as described therefore depends on relevant contrasts, including what it is not. This is where the cup example and temporal example should converge—not merely repeat the opening sentence.
+
+### 7.7 What the principle establishes—and what it does not
+
+State the result narrowly. Contrast may be a necessary condition for identifying or describing something. The chapter must say whether it also claims to explain truth, justification, or reliable access to what is described. The current material does not yet establish those stronger claims. Likewise, an epistemological conclusion about how things are known should not silently become the claim that physical reality itself is constituted by descriptions.
+
+### 7.8 Objections, limits, and final return
+
+Address the most important scope questions: Does the principle concern things as described, things as known, or things as they exist? Does the relevant background depend on a describer or a purpose? What would show that the account is more than the general observation that differences help us identify things? Close by returning to the opening claim and stating exactly what the chapter has earned.
+
+I would leave measurement as a brief illustration or with Chapter 4’s construction material, rather than making it a separate proof that reality must obey DT. The probability and quantum outlines should likewise remain outside this chapter’s central argument unless they are independently developed and shown to support the Principle of the Moment.
+
+The strongest direction is: from contrast as the condition of description, to context as constitutive of what is described, to the moment as a case of that principle, and finally to a bounded claim about knowability. That gives Chapter 7 a real culminating argument without turning the epistemological thesis into an unsupported physical or metaphysical “theory of everything.”
+
 
 # Chapter 7 — The Principle of the Moment
 
