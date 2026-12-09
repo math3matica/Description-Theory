@@ -1,76 +1,17 @@
-# Proposed Chapter 4 Structure — Planning Outline (Not Canonical Prose)
-
-*This outline is a planning proposal for developing the canonical chapter. All existing Chapter 4 material below is preserved unchanged.*
-
-<span style="color: blue">
-<strong>4.1 Purpose and scope</strong><br><br>
-&bull; State that Chapter 4 constructs descriptive contexts using principles established earlier.<br>
-&bull; Explain what the chapter aims to demonstrate: that contrast can represent the modeled features within these constructions.<br>
-&bull; Distinguish model choices from claims about the inherent structure of reality; do not imply that the constructions exhaust their subject.<br>
-&bull; Preview the sequence: space → artistic color description → images → time → spatial-temporal contexts.<br><br>
-<strong>4.2 Constructing a spatial descriptive field</strong><br><br>
-1. Introduce a reference point within the model.<br>
-2. Build a one-directional sequence through successive contrasts, with each new point situated against its accumulated background.<br>
-3. Explain how ordered positions allow comparison, without claiming that this alone establishes a physical unit, equal intervals, or a metric.<br>
-4. Extend the construction to bidirectional spatial relations, distinguishing them from temporal succession.<br>
-5. Group neighboring relations into local contexts.<br>
-6. Combine one-dimensional constructions into two or more dimensions.<br>
-7. Treat diagonals and further relations as extensions of an established spatial field.<br>
-8. Clarify that “vector-like” describes the arrangement; it does not introduce vector operations. Keep spatial Flow distinct from Flow in associated contexts.<br><br>
-<strong>4.3 Constructing an artistic descriptive context for color</strong><br><br>
-<strong>4.3.1 Introduce the color context to be constructed</strong><br><br>
-&bull; Explain that this chapter uses an artistic description of color as the model to be constructed.<br>
-&bull; State that this is not a definitive or exhaustive model of color in every sense.<br>
-&bull; Introduce Tone, Hue, and Saturation as the components this artistic description uses.<br>
-&bull; Defer comparison with biological and physiological descriptions of human vision—including cones and rods—to Chapter 5, where the relationship between the two models can be examined.<br><br>
-<strong>4.3.2 Construct Tone</strong><br><br>
-&bull; Construct the Tone context from Black and White as opposing poles.<br>
-&bull; Describe tones through their relations within the Black and White contexts.<br>
-&bull; Explain inversion and the relation between opposite tones.<br>
-&bull; Treat divisions as choices within the model; do not assume equal intervals or derive a physical unit.<br><br>
-<strong>4.3.3 Construct Hue</strong><br><br>
-&bull; Model Hue as a circular context whose final division returns to its first.<br>
-&bull; Explain that the divisions depend on the model being built; they are not a universal or physiological rule.<br><br>
-<strong>4.3.4 Construct Saturation</strong><br><br>
-&bull; Give each Hue its own saturation context, terminating at a shared Neutral.<br>
-&bull; Clarify that Neutral is not a particular Tone or a specific gray.<br>
-&bull; Treat the number and spacing of divisions as choices within the model.<br><br>
-<strong>4.3.5 Present the constructed color context</strong><br><br>
-&bull; Bring Tone, Hue, and Saturation together as the artistic color context constructed in this chapter.<br>
-&bull; Treat a color as a Thing/context described through those components.<br>
-&bull; Explain that a hex value can serve as a convenient name for a color, not as the explanation of its DT context.<br>
-&bull; If useful, show how the constructed context can correspond to a familiar artistic color representation; present that as an application, not as the basis or a definitive account of color.<br>
-&bull; Summarize what this construction represents and what it does not claim.<br><br>
-<strong>4.4 Constructing an image context</strong><br><br>
-1. Define an image as a spatial field of pixels or points.<br>
-2. Relate the color context at each point to its position within the spatial field.<br>
-3. Explain how groupings of points can establish pictured Things and foreground/background relations within a particular image.<br>
-4. Distinguish spatial Flow from Flow in color or other associated contexts; do not assume one automatically determines another.<br>
-5. Use an image example to show how the spatial and artistic color constructions work together.<br><br>
-<strong>4.5 Constructing a temporal context</strong><br><br>
-&bull; Introduce the temporal relation used by the model, such as a present state described against a prior state.<br>
-&bull; Distinguish temporal succession from bidirectional spatial relations.<br>
-&bull; Identify the temporal ordering as a modeling choice, not a claim that the model has established the inherent nature of time.<br><br>
-<strong>4.6 Constructing spatial-temporal contexts: video</strong><br><br>
-&bull; Extend the image construction across time to describe video.<br>
-&bull; State how the model relates a frame to its predecessor and, if included, its successor.<br>
-&bull; Treat the chosen temporal relations as part of the model rather than a universal account of time or motion.<br><br>
-<strong>4.7 What the demonstration establishes</strong><br><br>
-&bull; Recap the constructions: space, artistic color, images, time, and spatial-temporal contexts.<br>
-&bull; State the result narrowly: the demonstration shows how contrast can represent the modeled features under the stated choices.<br>
-&bull; Transition to Chapter 5’s examination of how the artistic color model relates to biological and physiological descriptions of human vision.<br><br>
-</span>
-
-## Proposed argument sequence
 
 ### 4.1 Purpose and scope of the demonstration
 
+**Chapter 4 Introduction: Chapter 4 aims to construct descriptive contexts which model a representation of reality using the primitive features presented in earlier chapters.**
 
 This chapter is concerned with proposing a context of descriptions which can be understood ultimately as what we would describe as videos. These constructions will use the principles established in previous chapters. The aim is to demonstrate how we can start with the principles of contrast to explain how any spatial-time representation can be presented. 
+
+**Distinguish model choices from claims about the inherent structure of reality; do not imply that the constructions exhaust their subject.
 
 The point of this chapter isn't to state that this model is how reality is constructed. The point of this chapter is to state this is how a specific model of representation of reality can be constructed. We will use the artist's model of the world as a basis for this construction. 
 
 The artist's description of the world is one of using space, color, and time to represent. In this context a painting is a spatial plane broken up into regions of varying colors, which themselves are composed of relatively defined tone, hue, and saturation. If the artist wanted to represent an event with time, they would use a series of these discrete events ordered and present them in sequence - such as an animation or film. 
+
+**Preview the sequence: space → artistic color description → images → time → spatial-temporal contexts.
 
 We will begin this chapter with a detailed exposition of how space can be represented from the fundamental principles of this theory. 
 
@@ -80,28 +21,45 @@ One a representation as a moment in a space can be established, we will explain 
 
 This representation in the following chapter will be mapped to a representation of perceived events as described by a description of the model of observation in physiology in the following chapter. That will be the focus of the following chapter. 
 
-<span style="color: red">Chapter 4 applies principles established earlier to construct a model of representation; it does not claim that reality itself is constructed this way. The method is generalizable to n dimensions, while this chapter works through three spatial dimensions and shows how the construction can extend to n dimensions. The sequence is spatial construction, the artistic description of color through Tone, Hue, and Saturation, image contexts, temporal construction, and spatial-temporal representations such as video. The artistic color context is one representational model, not a definitive account of color. Chapter 5 will examine how it maps onto biological and physiological descriptions of human vision, including cones and rods. This chapter demonstrates how contrast can represent the features included in its constructions without claiming to exhaust reality.</span>
+ The method is generalizable to n dimensions, while this chapter works through three spatial dimensions and shows how the construction can extend to n dimensions. 
 
-### 4.2 Constructing a spatial descriptive field
+**Justification for this chapter in reference to the overall argument.** 
 
-The section should move from a simple ordered construction toward a multidimensional field, with each step establishing what the next one needs.
+This chapter demonstrates the tools previously introduced and will provide an acceptance by the reader of how they can model concrete examples, while the next chapter will attempt to model more abstract notions.
+
+### 4.2 Constructing a spatial descriptive context
+
+#### 4.2.0 Brief overview of the construction
+
+**Justification for starting with space**
+we will be modeling an image and so we will need the area of the image. This area is easiest to describe as space. To understand this, for 2d works think of a plane, for 3d works think of the area a thing inhabits. What we are wanting to establish is how we can use the notion of contrast without any defined thing to establish this empty thing which is used for our purposes of describing things. This is a messy problem. 
+
+**Derive directionality from contrast**
+The initial stages of this will be describing how with contrast alone one can arrive at an explanation of space. We will proceed from simplest principles by extending what tools we have to construct new tools to establish the model of space. The initial tool will be a model of directionality.
+
+**derive dimensionality from direction**
+The spatial construction proceeds in stages. First, one-directional one-dimensionality is built iteratively: each point is the focus against a background formed from preceding point(s). Next comes bidirectional one-dimensionality, in which `(n)` is described in relation to both `(n-1)` and `(n+1)`. Two-dimensionality arises by combining two such bidirectional one-dimensional constructions; further dimensions extend the same principle.
+
+**derivation of other directional and associated contexts**
+Diagonal relations are not primitive parts of that initial construction. They emerge among established points and form a separate associated context. The points can also be defined through other contexts and used to derive spatial directionality; the derivation need not begin with direction. “Vector-like” is an analogy for the arrangement, not a proposal to use vector operations.
+
+**Directionality as a model for time**
+Time in the standard sense is a consistently forward sequence: the current state `(n)` is foreground against `(n-1)`, and the next state continues as `(n+1) > (n)`. This is distinct from bidirectional spatial relations. Spatial, color, texture, and other associated contexts remain distinct but interdependent, so Flow in one does not automatically transfer to another. The spatial construction is appended to Chapter 4; its final position and section numbering remain open for the planned reorganization.
 
 #### 4.2.1 Establish the starting point
 
-Introduce `n₀` as the first point in the model’s construction—a reference within the context, not necessarily an absolute location in reality.
+We begin by asserting a point which will be used for our construction. This point is not anything of substance, it is an intellectual reference. We state this `n₀` as the first point in the model’s construction—a reference within the context, not necessarily an absolute location in reality.
 
 **Establishes:** A point can be introduced as part of a descriptive construction.
 
 #### 4.2.2 Construct a one-directional sequence
 
-Add points iteratively through contrast with the preceding point or points:
+Once we have established the existence of a point, we will use that same justification in invoking a substance less point to add a reference to our original point. These descriptions are a descriptive context such that the foreground is the established foreground, it is not probability of being the background. So a new point will be a foreground with the original point being the background. We then add points iteratively through contrast with the preceding point or points as follows:
 
-```text
 (n₁) > (n₀)
 (n₂) > (n₁)
 (n₃) > (n₂)
 ...
-```
 
 Each new point is defined within the sequence rather than as an isolated coordinate. More specifically, each new point is itself a descriptive context: the immediately preceding point is its background, and the accumulated earlier points are included in that background. This cumulative background establishes the one-directional construction; the successive contrasts above should not be read as independent adjacent-point links.
 
@@ -113,14 +71,18 @@ Once the sequence provides consistent order, explain how it becomes possible to 
 
 **Establishes:** Directional ordering provides a basis for shared unit-based comparison. It does not by itself establish a particular physical unit, equal intervals, or a metric.
 
+<span style="color:red">I forget what is attempting to be spoken of here, I need to revisit this for this particular point in the argument. I am unsure if this is relevant here</span>
+
 #### 4.2.4 Extend the sequence to bidirectional spatial relations
+
+We have established a description of a point which has a background made up of other points and which it is itself a background to another point. 
+
+We will take this and expand it by creating a duplicate and reversing the direction and assign each a point in a new context to each of these duplicates. So there is going to be a context which each point has a previous and next point which it can reference. so description of (x sub 0)>(x sub 1) and (x sub -1) are equally likely. 
 
 For spatial construction, describe a point in relation to points on both sides:
 
-```text
 (nₓ) > (nₓ₋₁)
 (nₓ) > (nₓ₊₁)
-```
 
 Make clear that this is a two-sided spatial context—not time running backward. The temporal model is a separate modeling choice.
 
@@ -165,6 +127,29 @@ Explain that “vector-like” describes the arrangement; it does not imply vect
 [[DT Notes 4.2]]
 
 ### 4.3 Constructing Tone from Black and White
+
+with a context describing space established, we will begin to establish a context which describes color. The artistic description of color is broken into tone, hue, and saturation. The first of these we will tackle is tone. Some of the tools we established for space can be use in constructing our tone context. 
+
+<span style="color: blue">
+<strong>4.3 Constructing an artistic descriptive context for color</strong><br><br>
+</span>
+
+<span style="color: blue">
+<strong>4.3.1 Introduce the color context to be constructed</strong><br><br>
+&bull; Explain that this chapter uses an artistic description of color as the model to be constructed.<br>
+&bull; State that this is not a definitive or exhaustive model of color in every sense.<br>
+&bull; Introduce Tone, Hue, and Saturation as the components this artistic description uses.<br>
+&bull; Defer comparison with biological and physiological descriptions of human vision—including cones and rods—to Chapter 5, where the relationship between the two models can be examined.<br><br>
+</span>
+
+<span style="color: blue">
+<strong>4.3.2 Construct Tone</strong><br><br>
+&bull; Construct the Tone context from Black and White as opposing poles.<br>
+&bull; Describe tones through their relations within the Black and White contexts.<br>
+&bull; Explain inversion and the relation between opposite tones.<br>
+&bull; Treat divisions as choices within the model; do not assume equal intervals or derive a physical unit.<br><br>
+</span>
+
 - Establish Black and White as opposite poles through the construction, rather than assume arbitrary endpoints.
 - Explain that divisions between them create model-specific gradient steps; the number may be finite or infinite.
 - Define a Tone as simultaneously positioned in the Black and White contexts.
@@ -605,6 +590,12 @@ This construction of the tone context within Description Theory provides a robus
 ````
 
 ### 4.4 Constructing Hue as a circular context
+<span style="color: blue">
+<strong>4.3.3 Construct Hue</strong><br><br>
+&bull; Model Hue as a circular context whose final division returns to its first.<br>
+&bull; Explain that the divisions depend on the model being built; they are not a universal or physiological rule.<br><br>
+</span>
+
 - Model hue as relative positions on a circular mapping whose final division returns to its first.
 - State that the divisions are determined by the model being built, not by a universal or physiological rule.
 
@@ -695,6 +686,13 @@ This construction of the tone context within Description Theory provides a robus
 ````
 
 ### 4.5 Constructing Saturation with a shared Neutral
+<span style="color: blue">
+<strong>4.3.4 Construct Saturation</strong><br><br>
+&bull; Give each Hue its own saturation context, terminating at a shared Neutral.<br>
+&bull; Clarify that Neutral is not a particular Tone or a specific gray.<br>
+&bull; Treat the number and spacing of divisions as choices within the model.<br><br>
+</span>
+
 - Give each hue its own saturation context, terminating at the same Neutral.
 - Clarify that Neutral is not a particular Tone or gray.
 - Explain that the number of divisions is specific to the model.
@@ -794,6 +792,15 @@ This construction of the tone context within Description Theory provides a robus
 ````
 
 ### 4.6 Describing a color as a Thing/context
+<span style="color: blue">
+<strong>4.3.5 Present the constructed color context</strong><br><br>
+&bull; Bring Tone, Hue, and Saturation together as the artistic color context constructed in this chapter.<br>
+&bull; Treat a color as a Thing/context described through those components.<br>
+&bull; Explain that a hex value can serve as a convenient name for a color, not as the explanation of its DT context.<br>
+&bull; If useful, show how the constructed context can correspond to a familiar artistic color representation; present that as an application, not as the basis or a definitive account of color.<br>
+&bull; Summarize what this construction represents and what it does not claim.<br><br>
+</span>
+
 - Define a color as a Thing/context with descriptions of Tone, Hue, and Saturation.
 - Use a hex value such as `#c610fb` as a convenient name, not as the explanation of its DT basis.
 - Demonstrate the one-to-one correspondence with art-program H/S/V values as an application of the DT construction, not its foundation.
@@ -853,6 +860,15 @@ To fully represent color within DT, we combine the contexts of tone, hue, and sa
 ````
 
 ### 4.7 Applying the color model to pictures
+<span style="color: blue">
+<strong>4.4 Constructing an image context</strong><br><br>
+1. Define an image as a spatial field of pixels or points.<br>
+2. Relate the color context at each point to its position within the spatial field.<br>
+3. Explain how groupings of points can establish pictured Things and foreground/background relations within a particular image.<br>
+4. Distinguish spatial Flow from Flow in color or other associated contexts; do not assume one automatically determines another.<br>
+5. Use an image example to show how the spatial and artistic color constructions work together.<br><br>
+</span>
+
 - Define the picture's space as a descriptive field of pixels and their relations.
 - Describe each pixel's color context within that field.
 - Explain how possible pixel groupings define foreground/background relations and how a pictured Thing, such as a chair-shape, is the relative collection of pixels composing it in that image.
@@ -945,6 +961,20 @@ By constructing spatial representations using DT, we can model images and videos
 ````
 
 ### 4.8 Extending the model to video
+<span style="color: blue">
+<strong>4.5 Constructing a temporal context</strong><br><br>
+&bull; Introduce the temporal relation used by the model, such as a present state described against a prior state.<br>
+&bull; Distinguish temporal succession from bidirectional spatial relations.<br>
+&bull; Identify the temporal ordering as a modeling choice, not a claim that the model has established the inherent nature of time.<br><br>
+</span>
+
+<span style="color: blue">
+<strong>4.6 Constructing spatial-temporal contexts: video</strong><br><br>
+&bull; Extend the image construction across time to describe video.<br>
+&bull; State how the model relates a frame to its predecessor and, if included, its successor.<br>
+&bull; Treat the chosen temporal relations as part of the model rather than a universal account of time or motion.<br><br>
+</span>
+
 - Extend the image context through a temporal context.
 - Explain that temporal relations depend on the model: a frame may relate to both its predecessor and successor, or a more classical sequence may define the next frame through the previous one.
 - Present the chosen relation as a modeling choice, not a claim about time's inherent nature.
@@ -979,6 +1009,13 @@ By constructing spatial representations using DT, we can model images and videos
 ````
 
 ### 4.9 What the demonstration establishes
+<span style="color: blue">
+<strong>4.7 What the demonstration establishes</strong><br><br>
+&bull; Recap the constructions: space, artistic color, images, time, and spatial-temporal contexts.<br>
+&bull; State the result narrowly: the demonstration shows how contrast can represent the modeled features under the stated choices.<br>
+&bull; Transition to Chapter 5’s examination of how the artistic color model relates to biological and physiological descriptions of human vision.<br><br>
+</span>
+
 - Recap how the contrast rules construct a basic model of space, color, images, and video.
 - State the demonstrated claim narrowly: contrast can express representations of the modeled things.
 - Point toward the later chapter's receptor-activation argument without introducing that argument here.
@@ -1083,12 +1120,3 @@ By continuing to apply DT to complex domains, we uncover new insights into the f
 
 
 ---
-
-## 3.4 Directional and Spatial Contexts
-
-The spatial construction proceeds in stages. First, one-directional one-dimensionality is built iteratively: each point is the focus against a background formed from preceding point(s). Next comes bidirectional one-dimensionality, in which `(n)` is described in relation to both `(n-1)` and `(n+1)`. Two-dimensionality arises by combining two such bidirectional one-dimensional constructions; further dimensions extend the same principle.
-
-Diagonal relations are not primitive parts of that initial construction. They emerge among established points and form a separate associated context. The points can also be defined through other contexts and used to derive spatial directionality; the derivation need not begin with direction. “Vector-like” is an analogy for the arrangement, not a proposal to use vector operations.
-
-Time in the standard sense is a consistently forward sequence: the current state `(n)` is foreground against `(n-1)`, and the next state continues as `(n+1) > (n)`. This is distinct from bidirectional spatial relations. Spatial, color, texture, and other associated contexts remain distinct but interdependent, so Flow in one does not automatically transfer to another. The spatial construction is appended to Chapter 4; its final position and section numbering remain open for the planned reorganization.
-

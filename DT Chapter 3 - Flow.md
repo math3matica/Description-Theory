@@ -9,7 +9,6 @@ The current proposed section order is:
 - 3.1 Why Flow Is Needed
 - 3.2 Asymmetry and the Emergence of Flow
 - 3.3 Finite Examples of Flow
-- ~~3.4 Thinks~~
 - 3.4 Bridge to Chapter 4
 
 The image, tone, hue, saturation, and video material is preserved below for later placement decisions; it is not yet assigned to canonical sections. The spatial section is appended to Chapter 4 pending its reorganization.
