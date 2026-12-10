@@ -153,6 +153,23 @@ What is important here is that Black and White are opposite poles, rather than a
 We could perform the operation of inverting tones in which each point on the scale is assigned to its corresponding opposite - black becomes white, 10% black becomes 10% white, etc. This operation performed on an image would effect no change in flow since flow in a 2d black and white image is established with differentiation of space. An image which has a small black dot on a large white paper has the focal point as the point. If the tones were inverted, the focus would now be the white dot against the black background.
 
 
+***Goal**:*
+
+*The objective is to construct a **tone context** within **Description Theory (DT)** that allows us to describe how things can be **lighter** or **darker** than another using collections of statements of difference. This construction aligns with the observation that negative and positive images share the same structure and that tones can be inverted without altering the fundamental information in an image.*
+
+***Key Observations**:*
+
+1. ***Tone** refers to the artistic quality of lightness or darkness of a thing, encompassing white, black, and various shades of gray.*
+
+2. ***Inversion of Tones**:*
+   - *Negative images retain the same structure as positive images.*
+   - *Inverting tones does not change the fundamental information or flow within an image.*
+   - *For any given tone, there exists an opposite tone along the tone scale.*
+
+3. ***Implication for Description Theory**:*
+   - *The positive and negative nature of images exists within a context.*
+   - *The information of the image resides within a more fundamental context, independent of tone inversion.*
+
 #### ***Representing Tone***
 
 ## *Introduction*
@@ -182,32 +199,6 @@ We could perform the operation of inverting tones in which each point on the sca
 - *To construct intermediate tones and establish relationships between them.*
 - *To enable the description of tones as lighter or darker relative to each other.*
 
----
-
-# *Constructing the Tone Context in Description Theory*
-
----
-
-## *Introduction*
-
-***Goal**:*
-
-*The objective is to construct a **tone context** within **Description Theory (DT)** that allows us to describe how things can be **lighter** or **darker** than another using collections of statements of difference. This construction aligns with the observation that negative and positive images share the same structure and that tones can be inverted without altering the fundamental information in an image.*
-
-***Key Observations**:*
-
-1. ***Tone** refers to the artistic quality of lightness or darkness of a thing, encompassing white, black, and various shades of gray.*
-
-2. ***Inversion of Tones**:*
-   - *Negative images retain the same structure as positive images.*
-   - *Inverting tones does not change the fundamental information or flow within an image.*
-   - *For any given tone, there exists an opposite tone along the tone scale.*
-
-3. ***Implication for Description Theory**:*
-   - *The positive and negative nature of images exists within a context.*
-   - *The information of the image resides within a more fundamental context, independent of tone inversion.*
-
----
 
 ## *Step-by-Step Construction of the Tone Context*
 

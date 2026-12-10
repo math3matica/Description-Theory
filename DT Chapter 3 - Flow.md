@@ -29,7 +29,7 @@ The following section examines how this structural asymmetry works through the d
 
 ### <span style="color: #0066cc">Context and the Scope of a Description</span>
 
-<span style="color: red">##</span> Flow arises from the structure of descriptions within a context: that structure can direct which Thing is foreground and which is background. In the descriptive convention used here to understand our world, space is a dominant context with a driving role in Flow. Color is described within space, and space is itself described within time.
+Flow arises from the structure of descriptions within a context: that structure can direct which Thing is foreground and which is background. In the descriptive convention used here to understand our world, space is a dominant context with a driving role in Flow. Color is described within space, and space is itself described within time.
 
 Consider a small object against a much larger spatial background. For this general spatial example, the object’s identity is not what explains the Flow; it could be a lamp, a circle, or another object. The concern is the spatial relation, which can direct the small object to be foreground against the larger background.
 
