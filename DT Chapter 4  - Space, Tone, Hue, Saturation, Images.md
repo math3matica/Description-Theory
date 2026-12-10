@@ -126,138 +126,100 @@ Explain that “vector-like” describes the arrangement; it does not imply vect
 
 [[DT Notes 4.2]]
 
-### 4.3 Constructing Tone from Black and White
+### 4.3 Constructing a color descriptive context
 
-with a context describing space established, we will begin to establish a context which describes color. The artistic description of color is broken into tone, hue, and saturation. The first of these we will tackle is tone. Some of the tools we established for space can be use in constructing our tone context. 
+**4.3.1 Introduce the color context to be constructed**
 
-<span style="color: blue">
-<strong>4.3 Constructing an artistic descriptive context for color</strong><br><br>
-</span>
+With a context describing space established, we will begin to establish a context which describes color. There are many potential models of color, but for simplicity we will use that used by painters and graphic designers. While this is the choice made in this work, it is not necessary - any model of color could suffice. In the following chapter we will demonstrate a mapping of the artistic model onto the biological model of the rods and cones of the eyes. This will demonstrate how with this toolkit we can demonstrate 'red' to mean the physiological reaction as well as the defined coordinate in an abstract space of colors.
 
-<span style="color: blue">
-<strong>4.3.1 Introduce the color context to be constructed</strong><br><br>
-&bull; Explain that this chapter uses an artistic description of color as the model to be constructed.<br>
-&bull; State that this is not a definitive or exhaustive model of color in every sense.<br>
-&bull; Introduce Tone, Hue, and Saturation as the components this artistic description uses.<br>
-&bull; Defer comparison with biological and physiological descriptions of human vision—including cones and rods—to Chapter 5, where the relationship between the two models can be examined.<br><br>
-</span>
+Defer comparison with biological and physiological descriptions of human vision—including cones and rods—to Chapter 5, where the relationship between the two models can be examined.
 
-<span style="color: blue">
-<strong>4.3.2 Construct Tone</strong><br><br>
-&bull; Construct the Tone context from Black and White as opposing poles.<br>
-&bull; Describe tones through their relations within the Black and White contexts.<br>
-&bull; Explain inversion and the relation between opposite tones.<br>
-&bull; Treat divisions as choices within the model; do not assume equal intervals or derive a physical unit.<br><br>
-</span>
+**4.3.2 Construct Tone**
 
-- Establish Black and White as opposite poles through the construction, rather than assume arbitrary endpoints.
-- Explain that divisions between them create model-specific gradient steps; the number may be finite or infinite.
-- Define a Tone as simultaneously positioned in the Black and White contexts.
-- Explain inversion as an exchange of those context-position assignments, while keeping spatial grouping and spatial Flow distinct from Tone-context Flow.
+Tone is the lightness/darkness of a given space. In perception it is the amount of light reflected off a surface. If a surface has no light reflected off of it, it is perceived as black. If a surface has all light which hits it reflected off of it and perceived it is perceived as white. The goal of this section is to establish "white" and "black".
 
-**Legacy reference — former tone construction and tone notes (review only)**
+Currently in our tool kit we have the notion of directionality. We have used it in a case that there is no "start" - no terminal thing which is the beginning of the sequence. We will now utilize a model which does not do this. Contexts can be arbitrary collections, so we can establish a context which is the directional context which proceeds from one thing and continually progresses away from it. 
 
-````markdown
-### **3.2 Representing Tone, Hue, and Saturation**
+**For this next step we need to justify a notion, within a context there can be an infinite number of descriptions. So for instance if a length of space was said to be 1 unit, it can be composed of an infinite number of infinitesimal units. -- fix this**
 
-In this section, we extend the application of Description Theory (DT) to represent the fundamental properties of color: **Tone**, **Hue**, and **Saturation**. By constructing specific contexts and leveraging the principles of DT, we model these properties within the system, demonstrating DT's capability to handle complex, continuous concepts.
+We can define a context which this occurs, and each progressive description within this context is defined as being further removed from the state of the original point. 
 
----
+We duplicate this context, having an identical context but align them so that the last description in the context is associated with the original description in the duplicated context. Since these are of equal length there is no issue here. The description which is furthest possibly away from the definition of one is the definition of the other. We arbitrarily name one pole "white", and the other pole "black." Each description is aligned with its associated description in the related context. 
 
-#### **Representing Tone**
+This may be hard to comprehend in terms of the infinite context, but one can imagine this in the finite example where there are 10, 100, 1000, etc such descriptions on this context. As the divisions get larger the poles remain and the difference just becomes more refined. Such a discrete context is also a legitimate model and useful when using it to describe a n-tone image. 
 
-## Introduction
+What is important here is that Black and White are opposite poles, rather than arbitrary endpoints in this construction. Black is defined as the complete opposite of what white is defined by, and vice versa. 
 
-**Goal**:
+We could perform the operation of inverting tones in which each point on the scale is assigned to its corresponding opposite - black becomes white, 10% black becomes 10% white, etc. This operation performed on an image would effect no change in flow since flow in a 2d black and white image is established with differentiation of space. An image which has a small black dot on a large white paper has the focal point as the point. If the tones were inverted, the focus would now be the white dot against the black background.
 
-The objective is to construct a **tone context** within **Description Theory (DT)** that allows us to describe how things can be **lighter** or **darker** than another using collections of statements of difference. This construction should align with the observation that negative and positive images share the same structure and that tones can be inverted without altering the fundamental information in an image.
 
-**Key Observations**:
+#### ***Representing Tone***
 
-1. **Tone** refers to the artistic quality of lightness or darkness of a thing, encompassing white, black, and various shades of gray.
+## *Introduction*
 
-2. **Inversion of Tones**:
+***Goal**:*
 
-    - Negative images retain the same structure as positive images.
-    - Inverting tones does not change the fundamental information or flow within an image.
-    - For any given tone, there exists an opposite tone along the tone scale.
-3. **Implication for Description Theory**:
+*The objective is to construct a **tone context** within **Description Theory (DT)** that allows us to describe how things can be **lighter** or **darker** than another using collections of statements of difference. This construction should align with the observation that negative and positive images share the same structure and that tones can be inverted without altering the fundamental information in an image.*
 
-    - The positive and negative nature of images exists within a context.
-    - The information of the image resides within a more fundamental context, independent of tone inversion.
+***Key Observations**:*
 
-**Objective**:
+1. ***Tone** refers to the artistic quality of lightness or darkness of a thing, encompassing white, black, and various shades of gray.*
 
-- To develop a tone context in DT that reflects these observations.
-- To define white and black as absolute values within this context.
-- To construct intermediate tones and establish relationships between them.
-- To enable the description of tones as lighter or darker relative to each other.
+2. ***Inversion of Tones**:*
+
+    - *Negative images retain the same structure as positive images.*
+    - *Inverting tones does not change the fundamental information or flow within an image.*
+    - *For any given tone, there exists an opposite tone along the tone scale.*
+3. ***Implication for Description Theory**:*
+
+    - *The positive and negative nature of images exists within a context.*
+    - *The information of the image resides within a more fundamental context, independent of tone inversion.*
+
+***Objective**:*
+
+- *To develop a tone context in DT that reflects these observations.*
+- *To define white and black as absolute values within this context.*
+- *To construct intermediate tones and establish relationships between them.*
+- *To enable the description of tones as lighter or darker relative to each other.*
 
 ---
 
-## Fundamental Concepts in Description Theory
-
----
----
-
-# Constructing the Tone Context in Description Theory
+# *Constructing the Tone Context in Description Theory*
 
 ---
 
-## Introduction
+## *Introduction*
 
-**Goal**:
+***Goal**:*
 
-The objective is to construct a **tone context** within **Description Theory (DT)** that allows us to describe how things can be **lighter** or **darker** than another using collections of statements of difference. This construction aligns with the observation that negative and positive images share the same structure and that tones can be inverted without altering the fundamental information in an image.
+*The objective is to construct a **tone context** within **Description Theory (DT)** that allows us to describe how things can be **lighter** or **darker** than another using collections of statements of difference. This construction aligns with the observation that negative and positive images share the same structure and that tones can be inverted without altering the fundamental information in an image.*
 
-**Key Observations**:
+***Key Observations**:*
 
-1. **Tone** refers to the artistic quality of lightness or darkness of a thing, encompassing white, black, and various shades of gray.
+1. ***Tone** refers to the artistic quality of lightness or darkness of a thing, encompassing white, black, and various shades of gray.*
 
-2. **Inversion of Tones**:
-   - Negative images retain the same structure as positive images.
-   - Inverting tones does not change the fundamental information or flow within an image.
-   - For any given tone, there exists an opposite tone along the tone scale.
+2. ***Inversion of Tones**:*
+   - *Negative images retain the same structure as positive images.*
+   - *Inverting tones does not change the fundamental information or flow within an image.*
+   - *For any given tone, there exists an opposite tone along the tone scale.*
 
-3. **Implication for Description Theory**:
-   - The positive and negative nature of images exists within a context.
-   - The information of the image resides within a more fundamental context, independent of tone inversion.
-
----
-
-## Fundamental Concepts in Description Theory
-
-Before constructing the tone context, it's essential to understand some key concepts and notation in DT:
-
-1. **Thing**: Any element or description within a context.
-
-2. **Context**: A set of Things and their relationships.
-
-3. **Descriptions of Difference**: Statements that distinguish one Thing from another.
-
-4. **Flow**: The tendency for one Thing to become the foreground over another based on asymmetry in descriptive demand.
-
-5. **Notation**:
-   - **(A)**: Denotes a Thing or a context named **A**.
-   - **(A) > (B)**: Indicates that **A** is the foreground over **B**.
-   - **(A): { (B), (C), ... }**: Context **A** contains Things **B**, **C**, etc.
-   - **(A) > (B): { (C), (D), ... }**: **A** is the foreground over **B**, which contains **C**, **D**, etc.
-
-6. **Directional Context**: An ordered sequence where each subsequent Thing is considered the foreground over the previous.
+3. ***Implication for Description Theory**:*
+   - *The positive and negative nature of images exists within a context.*
+   - *The information of the image resides within a more fundamental context, independent of tone inversion.*
 
 ---
 
-## Step-by-Step Construction of the Tone Context
+## *Step-by-Step Construction of the Tone Context*
 
-### **Step 1: Constructing the Base Context**
+### ***Step 1: Constructing the Base Context***
 
-We start by constructing a context that contains descriptions representing differences at incremental steps.
+*We start by constructing a context that contains descriptions representing differences at incremental steps.*
 
-**Definitions**:
+***Definitions**:*
 
-- Let **(Tₙ)** represent a tone at step **n**, where **n** is a non-negative integer.
+- *Let **(Tₙ)** represent a tone at step **n**, where **n** is a non-negative integer.*
 
-- **Base Descriptions**:
+- ***Base Descriptions**:*
 
   ```
   (X) > (T₀)
@@ -266,248 +228,248 @@ We start by constructing a context that contains descriptions representing diffe
   ...
   ```
 
-- Each description corresponds to:
+- *Each description corresponds to:*
 
   ```
   (X) > (Y): { (T₀), (T₁), ..., (Tₙ) }
   ```
 
-- This can be interpreted as:
+- *This can be interpreted as:*
 
   ```
   (X) > ((Tₙ) > (Tₙ₋₁) > ... > (T₀))
   ```
 
-**Explanation**:
+***Explanation**:*
 
-- **(X)** is a base Thing from which we define the tones.
-- **(Y)** is a context containing the tones **(T₀)** to **(Tₙ)**.
-- The description indicates that **(X)** is foreground over **(Y)**, which in turn is an ordered sequence where each **(Tₙ)** is foreground over **(Tₙ₋₁)**.
+- ***(X)** is a base Thing from which we define the tones.*
+- ***(Y)** is a context containing the tones **(T₀)** to **(Tₙ)**.*
+- *The description indicates that **(X)** is foreground over **(Y)**, which in turn is an ordered sequence where each **(Tₙ)** is foreground over **(Tₙ₋₁)**.*
 
 ---
 
-### **Step 2: Defining White and Black as Absolute Values**
+### ***Step 2: Defining White and Black as Absolute Values***
 
-We define **white** and **black** as the limits of our constructed context.
+*We define **white** and **black** as the limits of our constructed context.*
 
-**Definitions**:
+***Definitions**:*
 
-- **White Context**:
+- ***White Context**:*
 
   ```
   (White) = lim_{n → ∞} (X) > (Y): { (T₀), (T₁), ..., (Tₙ) }
   ```
 
-  - This represents that **(White)** is defined as the limit where the context **(Y)** contains an infinite number of tones.
+  - *This represents that **(White)** is defined as the limit where the context **(Y)** contains an infinite number of tones.*
 
-- **Black Context**:
+- ***Black Context**:*
 
   ```
   (Black) = lim_{n → ∞} (X) > (Z): { (T₀'), (T₁'), ..., (Tₙ') }
   ```
 
-  - Similarly, **(Black)** is defined with its own context **(Z)**.
+  - *Similarly, **(Black)** is defined with its own context **(Z)**.*
 
-**Explanation**:
+***Explanation**:*
 
-- **(White)** is defined by the descriptive context where white is the foreground in the limit as **n** approaches infinity.
-- **(Black)** is defined similarly for black.
-- The contexts for white and black are structurally similar but represent opposite extremes.
+- ***(White)** is defined by the descriptive context where white is the foreground in the limit as **n** approaches infinity.*
+- ***(Black)** is defined similarly for black.*
+- *The contexts for white and black are structurally similar but represent opposite extremes.*
 
 ---
 
-### **Step 3: Establishing the Ambiguity at the Base Level**
+### ***Step 3: Establishing the Ambiguity at the Base Level***
 
-At the base level **(T₀)**, there is ambiguity in the description.
+*At the base level **(T₀)**, there is ambiguity in the description.*
 
-**Definitions**:
+***Definitions**:*
 
-- In the **White Context**:
+- *In the **White Context**:*
 
   ```
   (White) > (~White): { (T₀) }
   ```
 
-  - **(~White)** represents "not white," defined by **(T₀)**.
+  - ***(~White)** represents "not white," defined by **(T₀)**.*
 
-- In the **Black Context**:
+- *In the **Black Context**:*
 
   ```
   (Black) > (~Black): { (T₀') }
   ```
 
-  - **(~Black)** represents "not black," defined by **(T₀')**.
+  - ***(~Black)** represents "not black," defined by **(T₀')**.*
 
-**Explanation**:
+***Explanation**:*
 
-- At the base level, both contexts express an ambiguity between the Thing and its negation.
-- This ambiguity reflects the indistinguishable nature of **(T₀)** in both contexts.
+- *At the base level, both contexts express an ambiguity between the Thing and its negation.*
+- *This ambiguity reflects the indistinguishable nature of **(T₀)** in both contexts.*
 
 ---
 
-### **Step 4: Defining White and Black Using Opposite Descriptions**
+### ***Step 4: Defining White and Black Using Opposite Descriptions***
 
-We emphasize that **(White)** is defined by the descriptive context where white is the foreground over its negation, and similarly for black.
+*We emphasize that **(White)** is defined by the descriptive context where white is the foreground over its negation, and similarly for black.*
 
-**Definitions**:
+***Definitions**:*
 
-- In the **White Context**:
+- *In the **White Context**:*
 
   ```
   (White) > (~White): { (Black), (Black), ..., (Black) }
   ```
 
-  - Here, **(~White)** is composed of multiple instances of **(Black)**.
+  - *Here, **(~White)** is composed of multiple instances of **(Black)**.*
 
-- In the **Black Context**:
+- *In the **Black Context**:*
 
   ```
   (Black) > (~Black): { (White), (White), ..., (White) }
   ```
 
-  - Similarly, **(~Black)** is composed of multiple instances of **(White)**.
+  - *Similarly, **(~Black)** is composed of multiple instances of **(White)**.*
 
-**Explanation**:
+***Explanation**:*
 
-- **(White)** is defined as precisely not **(Black)**, with **(~White)** consisting of **(Black)** descriptions.
-- **(Black)** is defined as precisely not **(White)**, with **(~Black)** consisting of **(White)** descriptions.
-- This reciprocal relationship establishes that white and black are polar opposites in the context.
-
----
-
-### **Step 5: Merging the Contexts to Establish the Spectrum**
-
-We recognize that at the base level, **(~White)** and **(~Black)** represent the same ambiguity, allowing us to conceptualize a continuous spectrum.
-
-**Definitions**:
-
-- Instead of writing an equation that may not align with our notation, we acknowledge:
-
-  - The base descriptions **(T₀)** and **(T₀')** in both contexts correspond to the same ambiguous state.
-  - This commonality allows us to merge the contexts at this point.
-
-**Explanation**:
-
-- By understanding that **(~White): { (T₀) }** and **(~Black): { (T₀') }** represent the same foundational ambiguity, we can stitch the white and black contexts together.
-- This merging creates a unified spectrum that encompasses all intermediate tones between black and white.
+- ***(White)** is defined as precisely not **(Black)**, with **(~White)** consisting of **(Black)** descriptions.*
+- ***(Black)** is defined as precisely not **(White)**, with **(~Black)** consisting of **(White)** descriptions.*
+- *This reciprocal relationship establishes that white and black are polar opposites in the context.*
 
 ---
 
-### **Step 6: Dividing the Spectrum into Discrete Units**
+### ***Step 5: Merging the Contexts to Establish the Spectrum***
 
-We discretize the infinite spectrum into a finite number of tones for practical use.
+*We recognize that at the base level, **(~White)** and **(~Black)** represent the same ambiguity, allowing us to conceptualize a continuous spectrum.*
 
-**Definitions**:
+***Definitions**:*
 
-- **Tone Divisions**:
+- *Instead of writing an equation that may not align with our notation, we acknowledge:*
 
-  - We define a set of tones **(Toneᵢ)**, where **i** ranges from 0 to **N**.
-  - **(Tone₀)** represents black.
-  - **(Tone_N)** represents white.
-  - Intermediate tones are defined accordingly.
+  - *The base descriptions **(T₀)** and **(T₀')** in both contexts correspond to the same ambiguous state.*
+  - *This commonality allows us to merge the contexts at this point.*
 
-- **Gradient Context**:
+***Explanation**:*
+
+- *By understanding that **(~White): { (T₀) }** and **(~Black): { (T₀') }** represent the same foundational ambiguity, we can stitch the white and black contexts together.*
+- *This merging creates a unified spectrum that encompasses all intermediate tones between black and white.*
+
+---
+
+### ***Step 6: Dividing the Spectrum into Discrete Units***
+
+*We discretize the infinite spectrum into a finite number of tones for practical use.*
+
+***Definitions**:*
+
+- ***Tone Divisions**:*
+
+  - *We define a set of tones **(Toneᵢ)**, where **i** ranges from 0 to **N**.*
+  - ***(Tone₀)** represents black.*
+  - ***(Tone_N)** represents white.*
+  - *Intermediate tones are defined accordingly.*
+
+- ***Gradient Context**:*
 
   ```
   (Gradient): { (Tone₀), (Tone₁), ..., (Tone_N) }
   ```
 
-- Each **(Toneᵢ)** can be defined as:
+- *Each **(Toneᵢ)** can be defined as:*
 
-  - In the **White Context**:
-
-    ```
-    (Toneᵢ): (White) > (~White): { (Black), ..., (Black) }  // i times
-    ```
-
-  - In the **Black Context**:
-
-    ```
-    (Tone_N₋ᵢ): (Black) > (~Black): { (White), ..., (White) }  // N - i times
-    ```
-
-**Explanation**:
-
-- The number of **(Black)** or **(White)** descriptions within **(~White)** or **(~Black)** corresponds to the tone's position in the gradient.
-- This structure allows us to represent each tone with a specific number of opposite descriptions, reflecting its relative lightness or darkness.
-
----
-
-### **Step 7: Recognizing Inverse Relationships Between Tones**
-
-We acknowledge that for each tone, there exists an inverse tone.
-
-**Definitions**:
-
-- For any tone **(Toneᵢ)**:
-
-  - Its inverse is **(Tone_N₋ᵢ)**.
-
-- The tones satisfy:
-
-  - **(Toneᵢ)** in the White Context:
+  - *In the **White Context**:*
 
     ```
     (Toneᵢ): (White) > (~White): { (Black), ..., (Black) }  // i times
     ```
 
-  - **(Tone_N₋ᵢ)** in the Black Context:
+  - *In the **Black Context**:*
 
     ```
     (Tone_N₋ᵢ): (Black) > (~Black): { (White), ..., (White) }  // N - i times
     ```
 
-**Explanation**:
+***Explanation**:*
 
-- This reflects the observation that a tone composed of **i** parts **Black** in **(~White)** has an inverse composed of **N - i** parts **White** in **(~Black)**.
-- The inverse tones share structural similarities but have opposite dominant components.
+- *The number of **(Black)** or **(White)** descriptions within **(~White)** or **(~Black)** corresponds to the tone's position in the gradient.*
+- *This structure allows us to represent each tone with a specific number of opposite descriptions, reflecting its relative lightness or darkness.*
 
 ---
 
-### **Step 8: Defining Lighter and Darker Contexts Through Juxtaposition**
+### ***Step 7: Recognizing Inverse Relationships Between Tones***
 
-By comparing any two tones, we can determine which is lighter or darker.
+*We acknowledge that for each tone, there exists an inverse tone.*
 
-**Definitions**:
+***Definitions**:*
 
-- **Lighter and Darker Relations**:
+- *For any tone **(Toneᵢ)**:*
 
-  - Given tones **(Toneₐ)** and **(Tone_b)**:
+  - *Its inverse is **(Tone_N₋ᵢ)**.*
 
-    - If **a > b**, then **(Toneₐ)** is lighter than **(Tone_b)**.
-    - If **a < b**, then **(Toneₐ)** is darker than **(Tone_b)**.
+- *The tones satisfy:*
 
-- We can express this relationship using contexts:
+  - ***(Toneᵢ)** in the White Context:*
+
+    ```
+    (Toneᵢ): (White) > (~White): { (Black), ..., (Black) }  // i times
+    ```
+
+  - ***(Tone_N₋ᵢ)** in the Black Context:*
+
+    ```
+    (Tone_N₋ᵢ): (Black) > (~Black): { (White), ..., (White) }  // N - i times
+    ```
+
+***Explanation**:*
+
+- *This reflects the observation that a tone composed of **i** parts **Black** in **(~White)** has an inverse composed of **N - i** parts **White** in **(~Black)**.*
+- *The inverse tones share structural similarities but have opposite dominant components.*
+
+---
+
+### ***Step 8: Defining Lighter and Darker Contexts Through Juxtaposition***
+
+*By comparing any two tones, we can determine which is lighter or darker.*
+
+***Definitions**:*
+
+- ***Lighter and Darker Relations**:*
+
+  - *Given tones **(Toneₐ)** and **(Tone_b)**:*
+
+    - *If **a > b**, then **(Toneₐ)** is lighter than **(Tone_b)**.*
+    - *If **a < b**, then **(Toneₐ)** is darker than **(Tone_b)**.*
+
+- *We can express this relationship using contexts:*
 
   ```
   (Toneₐ) > (Tone_b)
   ```
 
-  - This indicates that **(Toneₐ)** is the foreground (lighter) over **(Tone_b)**.
+  - *This indicates that **(Toneₐ)** is the foreground (lighter) over **(Tone_b)**.*
 
-**Explanation**:
+***Explanation**:*
 
-- The relative lightness or darkness of a tone is determined by its position in the gradient.
-- By juxtaposing tones, we establish their relationships in terms of lightness and darkness within the context.
+- *The relative lightness or darkness of a tone is determined by its position in the gradient.*
+- *By juxtaposing tones, we establish their relationships in terms of lightness and darkness within the context.*
 
 ---
 
-## Formalizing the Notation and Ensuring Consistency
+## *Formalizing the Notation and Ensuring Consistency*
 
-To ensure clarity and consistency, we formalize the notation as follows:
+*To ensure clarity and consistency, we formalize the notation as follows:*
 
-1. **Contexts and Things**:
+1. ***Contexts and Things**:*
 
-   - **(ContextName): { (Thing₁), (Thing₂), ... }**
+   - ***(ContextName): { (Thing₁), (Thing₂), ... }***
 
-2. **Directional Relationships**:
+2. ***Directional Relationships**:*
 
-   - **(Foreground) > (Background)**
-   - **(Foreground) > (Background): { (SubThing₁), (SubThing₂), ... }**
+   - ***(Foreground) > (Background)***
+   - ***(Foreground) > (Background): { (SubThing₁), (SubThing₂), ... }***
 
-3. **Examples**:
+3. ***Examples**:*
 
-   - **Incremental Tone Descriptions**:
+   - ***Incremental Tone Descriptions**:*
 
      ```
      (X) > (T₀)
@@ -516,21 +478,21 @@ To ensure clarity and consistency, we formalize the notation as follows:
      ...
      ```
 
-   - **Interpreting the Directional Context**:
+   - ***Interpreting the Directional Context**:*
 
      ```
      (X) > ((Tₙ) > (Tₙ₋₁) > ... > (T₀))
      ```
 
-4. **Defining White and Black**:
+4. ***Defining White and Black**:*
 
-   - **White**:
+   - ***White**:*
 
      ```
      (White) = lim_{n → ∞} (X) > (Y): { (T₀), (T₁), ..., (Tₙ) }
      ```
 
-   - **Black**:
+   - ***Black**:*
 
      ```
      (Black) = lim_{n → ∞} (X) > (Z): { (T₀'), (T₁'), ..., (Tₙ') }
@@ -538,56 +500,56 @@ To ensure clarity and consistency, we formalize the notation as follows:
 
 ---
 
-## Applying the Tone Context in Description Theory
+## *Applying the Tone Context in Description Theory*
 
-### **Understanding the Role of Flow**
+### ***Understanding the Role of Flow***
 
-- **Flow** arises from the asymmetry in descriptive demand between the foreground and background.
-- In our tone context:
-  - **Lighter Tones** (with more descriptions of the opposite color) require more descriptive demand.
-  - **Darker Tones** (with fewer descriptions) require less descriptive demand.
-- This aligns with the perception that lighter areas may draw more attention due to their complexity.
+- ***Flow** arises from the asymmetry in descriptive demand between the foreground and background.*
+- *In our tone context:*
+  - ***Lighter Tones** (with more descriptions of the opposite color) require more descriptive demand.*
+  - ***Darker Tones** (with fewer descriptions) require less descriptive demand.*
+- *This aligns with the perception that lighter areas may draw more attention due to their complexity.*
 
-### **Practical Use of the Gradient Context**
+### ***Practical Use of the Gradient Context***
 
-- The gradient context provides a framework for:
+- *The gradient context provides a framework for:*
 
-  - **Describing visual elements** in terms of their tones.
-  - **Comparing tones** to determine relative lightness or darkness.
-  - **Understanding the relationships** between different areas in an image based on tone.
+  - ***Describing visual elements** in terms of their tones.*
+  - ***Comparing tones** to determine relative lightness or darkness.*
+  - ***Understanding the relationships** between different areas in an image based on tone.*
 
-- By using discrete divisions, we can apply this context to digital imaging, art analysis, and other fields requiring precise tone descriptions.
-
----
-
-## Conclusion
-
-By constructing the tone context as outlined, we achieve the following:
-
-- **Consistent Notation**: We have corrected and standardized the notation for clarity.
-
-- **Reflecting Observations**: The context aligns with the observation that images retain their fundamental information upon tone inversion.
-
-- **Defining Absolute Values**: White and black are defined as absolute limits within the context, precisely as not being the other.
-
-- **Establishing a Gradient**: We have created a continuous spectrum of tones that can be discretized as needed.
-
-- **Enabling Comparative Descriptions**: The context allows for the description of tones as lighter or darker relative to each other through the juxtaposition of tones.
-
-- **Maintaining Flow Consistency**: The flow within images is preserved across tone inversions, which is reflected in our tone context.
+- *By using discrete divisions, we can apply this context to digital imaging, art analysis, and other fields requiring precise tone descriptions.*
 
 ---
 
-## Final Thoughts
+## *Conclusion*
 
-This construction of the tone context within Description Theory provides a robust framework for analyzing and describing tones in images and other visual media. By focusing on the relationships between tones and the flow resulting from descriptive demand, we can better understand and communicate the nuances of lightness and darkness in artistic and practical applications.
+*By constructing the tone context as outlined, we achieve the following:*
 
-**Note**: The notation used here adheres to the conventions we've agreed upon, ensuring clarity and consistency. If further clarification or examples are needed, please feel free to ask.
+- ***Consistent Notation**: We have corrected and standardized the notation for clarity.*
+
+- ***Reflecting Observations**: The context aligns with the observation that images retain their fundamental information upon tone inversion.*
+
+- ***Defining Absolute Values**: White and black are defined as absolute limits within the context, precisely as not being the other.*
+
+- ***Establishing a Gradient**: We have created a continuous spectrum of tones that can be discretized as needed.*
+
+- ***Enabling Comparative Descriptions**: The context allows for the description of tones as lighter or darker relative to each other through the juxtaposition of tones.*
+
+- ***Maintaining Flow Consistency**: The flow within images is preserved across tone inversions, which is reflected in our tone context.*
+
+---
+
+## *Final Thoughts*
+
+*This construction of the tone context within Description Theory provides a robust framework for analyzing and describing tones in images and other visual media. By focusing on the relationships between tones and the flow resulting from descriptive demand, we can better understand and communicate the nuances of lightness and darkness in artistic and practical applications.*
+
+***Note**: The notation used here adheres to the conventions we've agreed upon, ensuring clarity and consistency. If further clarification or examples are needed, please feel free to ask.*
 
 ---
 ---
 
-````
+
 
 ### 4.4 Constructing Hue as a circular context
 <span style="color: blue">
