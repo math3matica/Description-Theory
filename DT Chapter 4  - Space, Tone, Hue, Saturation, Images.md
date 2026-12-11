@@ -491,28 +491,6 @@ We could perform the operation of inverting tones in which each point on the sca
 
 ---
 
-## *Applying the Tone Context in Description Theory*
-
-### ***Understanding the Role of Flow***
-
-- ***Flow** arises from the asymmetry in descriptive demand between the foreground and background.*
-- *In our tone context:*
-  - ***Lighter Tones** (with more descriptions of the opposite color) require more descriptive demand.*
-  - ***Darker Tones** (with fewer descriptions) require less descriptive demand.*
-- *This aligns with the perception that lighter areas may draw more attention due to their complexity.*
-
-### ***Practical Use of the Gradient Context***
-
-- *The gradient context provides a framework for:*
-
-  - ***Describing visual elements** in terms of their tones.*
-  - ***Comparing tones** to determine relative lightness or darkness.*
-  - ***Understanding the relationships** between different areas in an image based on tone.*
-
-- *By using discrete divisions, we can apply this context to digital imaging, art analysis, and other fields requiring precise tone descriptions.*
-
----
-
 ## *Conclusion*
 
 *By constructing the tone context as outlined, we achieve the following:*
@@ -529,37 +507,21 @@ We could perform the operation of inverting tones in which each point on the sca
 
 - ***Maintaining Flow Consistency**: The flow within images is preserved across tone inversions, which is reflected in our tone context.*
 
----
-
-## *Final Thoughts*
-
-*This construction of the tone context within Description Theory provides a robust framework for analyzing and describing tones in images and other visual media. By focusing on the relationships between tones and the flow resulting from descriptive demand, we can better understand and communicate the nuances of lightness and darkness in artistic and practical applications.*
-
-***Note**: The notation used here adheres to the conventions we've agreed upon, ensuring clarity and consistency. If further clarification or examples are needed, please feel free to ask.*
 
 ---
----
-
-
 
 ### 4.4 Constructing Hue as a circular context
-<span style="color: blue">
-<strong>4.3.3 Construct Hue</strong><br><br>
-&bull; Model Hue as a circular context whose final division returns to its first.<br>
-&bull; Explain that the divisions depend on the model being built; they are not a universal or physiological rule.<br><br>
-</span>
 
-- Model hue as relative positions on a circular mapping whose final division returns to its first.
-- State that the divisions are determined by the model being built, not by a universal or physiological rule.
+In our model of color we will be defining hue as a specific identifier for a color. In color models this is often depicted as a color wheel. While darker and lighter versions of a color exist - as well as more vibrant and less vibrant (what we will discuss in the construction of the saturation scale), hue is identified as the identity of the color. The wheel is the geometry which we will model with our tools for defining our hue things. 
 
-**Legacy reference — former hue construction (review only)**
+**4.3.1 Constructing a wheel**
 
-````markdown
-#### **Representing Hue**
+A circular direction context is one such that (eventually) the next relative thing is a previous thing. If you were walking on a circular path, eventually the next stone you step on would have been a previous stone you had stepped on. 
 
-**Definition**:
+To construct this we will initially have a simple context such that a finite case where a thing is a foreground to a background, then the next thing which has is the foreground has the previous thing that is the background, and this is the first thing we had described.
 
-**Hue** refers to the attribute of color that defines its position on the color spectrum (e.g., red, green, blue). Unlike tone, hue is circular in nature, as the color spectrum wraps around (e.g., from red back to red through all other colors).
+We can build up from this context by having another intermediary thing such that (1)>(3), (2)>(1), (3)>(2). And then we can again construct another context which has four things, and so on ad infinitum. What is important here is that these are divisions of a circular context with the infinite case being infinitesimal divisions of the circle.
+
 
 **Construction**:
 
@@ -610,7 +572,8 @@ We could perform the operation of inverting tones in which each point on the sca
 
    - This captures the continuous, circular nature of hue transitions.
 
-**Dividing Hue into Discrete Steps**:
+
+**4.3.2 Choosing the context for our model**
 
 - In practical applications, we often divide the hue circle into finite steps.
 - For example, in the HSV (Hue, Saturation, Value) color model, hue is represented as an angle from 0° to 360°.
@@ -634,10 +597,8 @@ We could perform the operation of inverting tones in which each point on the sca
 
 - By defining these contrasts, we represent the progression of hues around the color circle within DT.
 
+
 ---
-
-````
-
 ### 4.5 Constructing Saturation with a shared Neutral
 <span style="color: blue">
 <strong>4.3.4 Construct Saturation</strong><br><br>
@@ -645,10 +606,13 @@ We could perform the operation of inverting tones in which each point on the sca
 &bull; Clarify that Neutral is not a particular Tone or a specific gray.<br>
 &bull; Treat the number and spacing of divisions as choices within the model.<br><br>
 </span>
+**PREVIOUS MODEL OF SATURATION IS PROBABLY WRONG, BELOW IS A RECONSIDERATION WHICH REVISES THE MODEL:**
 
-- Give each hue its own saturation context, terminating at the same Neutral.
-- Clarify that Neutral is not a particular Tone or gray.
-- Explain that the number of divisions is specific to the model.
+Saturation is the vibrancy of a color. a pure color is fully saturated whereas a color which isn't saturated approaches a common gray. In painting this is intuitive as mixing many vibrant pure colors from around the color wheel together produces 'mud'. 
+
+Saturation is in reality an ambiguity of colors. The mud is created from the grouping of distinct colors so they are no longer specifically identifiable. Within computer graphics a color is desaturated by having more equal representation of RGB than of one or two of RGB. 
+
+*this revision will provide an opportunity to build a novel model which may illuminate another modeling technique with DT*
 
 **Legacy reference — former saturation construction (review only)**
 
@@ -744,19 +708,14 @@ We could perform the operation of inverting tones in which each point on the sca
 
 ````
 
+---
 ### 4.6 Describing a color as a Thing/context
-<span style="color: blue">
-<strong>4.3.5 Present the constructed color context</strong><br><br>
-&bull; Bring Tone, Hue, and Saturation together as the artistic color context constructed in this chapter.<br>
-&bull; Treat a color as a Thing/context described through those components.<br>
-&bull; Explain that a hex value can serve as a convenient name for a color, not as the explanation of its DT context.<br>
-&bull; If useful, show how the constructed context can correspond to a familiar artistic color representation; present that as an application, not as the basis or a definitive account of color.<br>
-&bull; Summarize what this construction represents and what it does not claim.<br><br>
-</span>
 
-- Define a color as a Thing/context with descriptions of Tone, Hue, and Saturation.
-- Use a hex value such as `#c610fb` as a convenient name, not as the explanation of its DT basis.
-- Demonstrate the one-to-one correspondence with art-program H/S/V values as an application of the DT construction, not its foundation.
+We now have the elements of what we will call our color thing. So when we have a (color), we can understand it as the description of (tone), (hue), and (saturation). 
+
+(color): {(tone), (hue), (saturation)}
+
+
 
 **Legacy reference — former combined tone, hue, and saturation material (review only)**
 
@@ -812,7 +771,19 @@ To fully represent color within DT, we combine the contexts of tone, hue, and sa
 
 ````
 
+---
 ### 4.7 Applying the color model to pictures
+
+We now have a representation of space, and color. We now can represent any two dimensional image of color within our framework. The purpose of this section of demonstrate that claim. Our first justification will be the partitioning of space into groups. So that within a space we can have a plane which has a context of (ball) and (background). We then will show how the contexts can be assigned colors. Then we'll describe how further divisions of colors within a partitioned space can render high fidelity images. 
+
+**4.7.1 Partitioning space into contexts**
+
+
+**4.7.2 Associating a context with a color**
+
+
+**4.7.3 Further division for high fidelity renders**
+
 <span style="color: blue">
 <strong>4.4 Constructing an image context</strong><br><br>
 1. Define an image as a spatial field of pixels or points.<br>
@@ -914,15 +885,19 @@ By constructing spatial representations using DT, we can model images and videos
 ````
 
 ### 4.8 Extending the model to video
+
+We have reached a justification of the argument so that the reader agrees that two dimensional - and even n-dimensional with the same given logic - can be represented with the tool kit. We now carry this towards representing time. This construction is done by the same method an animator represents time - consecutive similar representations which have an agreed associated context. We begin with a brief construction of our time context, then apply that to the images we have constructed.
+
+
 <span style="color: blue">
-<strong>4.5 Constructing a temporal context</strong><br><br>
+<strong>4.8.1 Constructing a temporal context</strong><br><br>
 &bull; Introduce the temporal relation used by the model, such as a present state described against a prior state.<br>
 &bull; Distinguish temporal succession from bidirectional spatial relations.<br>
 &bull; Identify the temporal ordering as a modeling choice, not a claim that the model has established the inherent nature of time.<br><br>
 </span>
 
 <span style="color: blue">
-<strong>4.6 Constructing spatial-temporal contexts: video</strong><br><br>
+<strong>4.8.2 Constructing spatial-temporal contexts: video</strong><br><br>
 &bull; Extend the image construction across time to describe video.<br>
 &bull; State how the model relates a frame to its predecessor and, if included, its successor.<br>
 &bull; Treat the chosen temporal relations as part of the model rather than a universal account of time or motion.<br><br>
@@ -963,7 +938,7 @@ By constructing spatial representations using DT, we can model images and videos
 
 ### 4.9 What the demonstration establishes
 <span style="color: blue">
-<strong>4.7 What the demonstration establishes</strong><br><br>
+<strong>4.9 What the demonstration establishes</strong><br><br>
 &bull; Recap the constructions: space, artistic color, images, time, and spatial-temporal contexts.<br>
 &bull; State the result narrowly: the demonstration shows how contrast can represent the modeled features under the stated choices.<br>
 &bull; Transition to Chapter 5’s examination of how the artistic color model relates to biological and physiological descriptions of human vision.<br><br>
