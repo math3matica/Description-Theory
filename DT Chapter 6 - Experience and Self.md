@@ -1,6 +1,19 @@
 # Chapter 6 — Model of Experience and Self
 
-<span style="color: blue">The point of this chapter is to build a further model which explores a model of organized experience and self. It asks how sensory qualities, mental contents, feelings, choices, and awareness are organized into an experience across moments—and how a sense of self relates to that organization. It builds on Chapter 5, but adds a different level of structure: mind, temporal continuity, and self. The aggregate framework can be a model here, while its mapping and conclusions remain open for argument.<br><br> The model is about the experience of human existence as a self. We will use the models previously established in order to build these. Time and continuity are laid over the model of a moment, so we we will first establish momentary experience with the understanding that the established time model applies cleanly.<br><b>The use of the term 'field':</b> The current work uses the term 'field' for sensory modalities, mind, and aggregates. There needs to be clarification need to be whether all these 'fields' are the same, and how this terminology is uses. I need to ensure that the term 'field' is defined. The term here I am using is like a mathematical field. The proper use would be 'context' so it should just establish the idea cleanly with the proper terminology withouth making it wishy/washy.</span>
+
+**The purpose of the chapter:**
+The focus of this chapter is the construction of a description of the 'self.' The purpose is to show that - even this most metaphysical and transient notion - can be (and must be) represented in terms of contrast. 
+
+**The goal of modeling the self:**
+As stated in previous models constructed, we are not attempting to build the De facto explanation of the self. We are merely modeling the self in a comprehensive manner, which is widely recognized in Buddhism, to be a complete representation of the notion of the self. 
+
+**Brief overview and justification of the model of self:**
+Buddhism provides a model of the self in terms of what they call the five aggregates of clinging *(pañcupādānakkhandha in Pali).* We will be appropriating the model for our argument, so the reader should not interpret this as a dissertation of Buddhist metaphysics. The purpose of the model is it is widely recognized as being a 'comprehensive' model of experience - akin to the artists' model of color.
+
+**Structure of the argument of Chapter 6:**
+We will begin by extending the model of chapter 5 towards a more abstract context of 'the mind.' This context is a bridge between perceptions and notions - the visual perception of a 'cat' and the ideas of a 'cat.' This moves towards an analysis of the model of the aggregated followed by a detailed exposition and construction of them. We'll then establish the notion of the context of (self), then the context of (now) - which lays the basis for the culmination of the thesis' argument.
+
+*The use of the term 'field': The current work uses the term 'field' for sensory modalities, mind, and aggregates. There needs to be clarification need to be whether all these 'fields' are the same, and how this terminology is uses. I need to ensure that the term 'field' is defined. The term here I am using is like a mathematical field. The proper use would be 'context' so it should just establish the idea cleanly with the proper terminology withouth making it wishy/washy.*
 
 ## Working Outline
 

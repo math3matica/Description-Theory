@@ -1,17 +1,24 @@
 
 # Chapter 5 — Physical Contexts and Subjective Qualities
 
-<span style="color: blue">This chapter is a bridge between the constructions we demonstrated in the previous chapter and a more general application of the theory to a model of subjectivity. The focus of this chapter is to provide a plausible model of the sense receptors which bridge points of contact of the human experience with subjective experience. This chapter is concerned with the mapping of the context of receptors activated on the body - such as the photo receptors of the eye - with the images we described in the previous chapter.<br><br>
 
-A model of sensory registration. It asks how a physical distinction becomes available to a sensing organism: physical difference → receptor interaction → bodily context → sensory distinction → subjective quality. Its role is to bridge the constructions in Chapter 4 to sensation. It need not, by itself, explain the whole of consciousness or the sense of self.</span>
+This chapter is a bridge between the constructions we demonstrated in the previous chapter and a more general application of the theory to a model of subjectivity. The focus of this chapter is to provide a plausible model of the sense receptors which bridge points of contact of the human experience with subjective experience. This chapter is concerned with the mapping of the context of receptors activated on the body - such as the photo receptors of the eye - with the images we described in the previous chapter.
+
+A model of sensory registration. It asks how a physical distinction becomes available to a sensing organism: physical difference → receptor interaction → bodily context → sensory distinction → subjective quality. Its role is to bridge the constructions in Chapter 4 to sensation. It need not, by itself, explain the whole of consciousness or the sense of self.
 
 
 **Chapter purpose:** Bridge the account of describable physical objects in Chapter 4 to sensory qualities. Show how physical differences are registered through the five senses and become associated with subjective qualities, without assuming that representing a sensation fully explains its subjective character.
 
 ### 5.1 From physical objects to sensing
-- Summarize what the earlier account establishes about describing physical objects and contexts.
-- Introduce the gap: describing a physical object is not yet explaining how it is sensed.
-- State the chapter’s question: how do physical differences become sensory registrations and experienced qualities?
+
+**Established representation of physical objects with the theory:**
+So far we have established that a thing can be represented in terms of contexts of descriptions which are merely statements of contrast. We have constructed a three-dimensional space with time, as well as provided a basic notion of associated quality with our construction of a 'color.' 
+
+**The gap this chapter will bridge:**
+We can now construct static objects using the tools. What we want now is to be able to show context of descriptions which are associated. That is to demonstrate a description of a physical explanation of a physical sensation with a description of the perception. For this we will construct in the four dimensional context a rough model of the physiology, and a rough model of the perception, then demonstrate the shared context which these are united.
+
+**What this chapter will answer:**
+This chapter will serve to argue to the reader that contrast is suffecient to provide an explanation for the spectra of perception from the physical reality to the subjective experience and their union. 
 
 ### 5.2 A common pattern for sensory registration
 - Establish a proposed sequence: **physical difference → receptor interaction → activation within a bodily context → sensory distinction → subjective quality**.
@@ -66,19 +73,12 @@ A model of sensory registration. It asks how a physical distinction becomes avai
 - Distinguish **describing the conditions of a sensation** from **explaining why it is subjectively experienced**. Make clear what the chapter actually establishes.
 
 ### 5.10 Limits and transition to Chapter 6
-- Summarize what the five-sense account establishes and what remains open.
-- Keep mind as the sixth sense, and the sense of self as an aggregate, for Chapter 6.
-- Transition from sensory qualities to the organization of experience, mind, and self.
 
-> **Agent suggested:** This chapter follows the spatial and temporal construction. The receptor-activation-to-color and color-to-quality bridge is a placement slot for later development; it is not present as developed prose in the current Chapters 5–7.
+**Bridge to Chapter 6:**
+The purpose of this chapter was to demonstrate how subjective and objective experience can be represented in this model. We constructed a model for the five physical senses which share the common construction of a subjective model, and a physiological model. 
 
-## Agent suggested: Receptor activations in context — content to be developed
+What we have constructed so far in the treatise is a justification that a model of contrast can describe a physical and perceptual description. The tools as presented can show that we can model the physical body of a fly, the path and activities of photons moving off surfaces and hitting receptors in the organism's eye. The activity of the receptor. The associated context of the representation of the physical scene with the activity of the receptors of the organism. What is left out is a model of the sensation of self for an organism in this experience. The next chapter will focus on a model of the subjective experience of 'self.' 
 
-## Agent suggested: From receptor activation to color and subjective qualities — content to be developed
-
-> **Agent suggested:** The existing perception material below is placed after that bridge as a candidate application. Its stronger consciousness and no-self statements are retained for review, not endorsed as proven here.
-
-> **Agent suggested:** Place after the physical-quality bridge as source material about perception, sensations, and thoughts.
 
 
 [[DT Notes 5]]

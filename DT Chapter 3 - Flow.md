@@ -1,17 +1,9 @@
 # 3. Flow 
 
-*This chapter is currently arranged as an organizational working draft.*
-
-*The goal of this version is not yet to present the final canonical Chapter 3. Instead, it groups the existing draft material into a cleaner section structure so the chapter can be revised one section at a time without discarding prior work.*
-
-The current proposed section order is:
-
 - 3.1 Why Flow Is Needed
 - 3.2 Asymmetry and the Emergence of Flow
 - 3.3 Finite Examples of Flow
 - 3.4 Bridge to Chapter 4
-
-The image, tone, hue, saturation, and video material is preserved below for later placement decisions; it is not yet assigned to canonical sections. The spatial section is appended to Chapter 4 pending its reorganization.
 
 ## 3.1 Why Flow Is Needed
 
@@ -171,78 +163,4 @@ The chapter therefore moves from the question of what directs foreground and bac
 
 ## 3.5 Bridge to Chapter 4
 
-Sections 3.1–3.4 establish the motivation for Flow, its emergence from asymmetry, the finite examples, and the infinite-background case that states the theoretical limit of the ordered description. Chapter 4 turns to a separate subject: the construction of spatial contexts and their applications. The material on images, tone, hue, saturation, and video remains preserved in the references below while its formal status and final placement are decided; it is not treated here as a further definition of Flow.
-
-### References from the Current Draft
-
-#### Previous §3.4 Bridge to Chapter 4 wording — retained for traceability
-
-````markdown
-Sections 3.1–3.3 establish the motivation for Flow, its emergence from asymmetry, and finite examples~~, and the theoretical role of Thinks~~. The spatial construction has been appended to Chapter 4 for later reordering and section numbering. The remaining draft material proposes applications to images, tone, hue, saturation, and video, along with a claim of universality. Those application materials remain preserved in the references below while their formal status and final placement are decided; they are not treated here as further definitions of Flow ~~or Think~~.
-````
-
-*Temporary editorial reference: this former section is retained here for traceability, not as canonical prose.*
-
-#### Former §3.6 source block — Bridge to Chapter 4 and application material
-
-````markdown
-## 3.6 Bridge to Chapter 4
-
-### Grouped Source Material
-
-- The current chapter drafts repeatedly move from Flow into space, image, tone, hue, saturation, and video representation.
-- Those moves likely belong to Chapter 4 and later application chapters, but they are preserved below rather than deleted.
-
-## Address Before Going to Chapter 4
-
-### Material Likely Belonging To Chapter 4 Or Later Application Chapters
-
-
-
----
----
-
-### **3.1 Constructing a Representation of Space**
-
-- **Establishing Directional Contexts**:
-  - **Descriptive Context**: Starting point `(n0)`.
-  - **Sequences of Nested Contexts**: Defining `(nx) > (nx-1)` and `(nx) > (nx+1)` for all integers `x`.
-- **Creating Higher-Order Contexts**:
-  - **Bidirectional Relationships**: Simultaneous contrasts in both directions.
-  - **Higher-Order Contexts `(Nx)`**: Organizing sequences into structured representations.
-- **Forming a Vector-Like Space**:
-  - **Alignment of Elements**: Consistent ordering across contexts.
-  - **Representation of Positions**: Each `(nx)` corresponds to a point or pixel in space.
-
-### **3.2 Applying to Image Representation**
-
-- **Pixels as `(nx)`**:
-  - **Describing Specific Pixels**: `(nx) > (~nx)`.
-  - **Nested Descriptions for Objects**: `((nx) > (~nx)) > (~House)` represents a pixel within a house.
-- **Extending to Images and Video**:
-  - **Images**: Describing each pixel and its relationship to others.
-  - **Video**: Incorporating time as an additional context `(Now) > (Then)`.
-
-### **3.3 Constructing Tone, Hue, and Saturation**
-
-- **Modeling Tone**:
-  - **Flow Contexts**: Ordering tones based on contrast (light to dark).
-- **Representing Hue**:
-  - **Color Spectrum**: Contrasts between different colors.
-- **Describing Saturation**:
-  - **Intensity of Color**: Contrasts between saturated and desaturated tones.
-- **Examples**:
-  - **Tone**: `(Light Gray) > (Dark Gray)`.
-  - **Hue**: `(Red) > (Not Red)`.
-  - **Saturation**: `(Vivid Color) > (Muted Color)`.
-
-### **3.4 Justifying the Claim of Universality**
-
-- **Argument**: Demonstrating that any image or video can be represented using DT.
-- **Examples from Various Domains**:
-  - **Art**: Paintings, photographs.
-  - **Media**: Film scenes, animations.
-- **Flexibility and Scalability**: The notation accommodates complexity and detail.
-
----
-````
+Chapter 3 establish the motivation for Flow, its emergence from asymmetry, the finite examples, and the infinite-background case that states the theoretical limit of the ordered description. Chapter 4 turns to a separate subject: the demonstration of the tools which we have constructed so far to present a visual representation of colored objects in three-dimensional space across time. Chapter four will demonstrate how these tools can be used to build such models which is justification for the notion that these representation of phenomena can be represented in terms of contrast.
