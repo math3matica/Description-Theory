@@ -29,6 +29,9 @@ This chapter demonstrates the tools previously introduced and will provide an ac
 
 ### 4.2 Constructing a spatial descriptive context
 
+
+This argument will follow the problem of two artists, Alice and Bob. Alice desires to communicate an image she has drawn to Bob, and Alice will communicate this with descriptions. 
+
 #### 4.2.0 Brief overview of the construction
 
 **Justification for starting with space**
@@ -39,6 +42,8 @@ The initial stages of this will be describing how with contrast alone one can ar
 
 **derive dimensionality from direction**
 The spatial construction proceeds in stages. First, one-directional one-dimensionality is built iteratively: each point is the focus against a background formed from preceding point(s). Next comes bidirectional one-dimensionality, in which `(n)` is described in relation to both `(n-1)` and `(n+1)`. Two-dimensionality arises by combining two such bidirectional one-dimensional constructions; further dimensions extend the same principle.
+
+What this means for Alice is that she will initially construct her system by painting the canvas half black and half white. In this division the black and white offer no information about what should be the focus of the image. It is neither a black painting on a white background, or a white painting on a black background. 
 
 **derivation of other directional and associated contexts**
 Diagonal relations are not primitive parts of that initial construction. They emerge among established points and form a separate associated context. The points can also be defined through other contexts and used to derive spatial directionality; the derivation need not begin with direction. “Vector-like” is an analogy for the arrangement, not a proposal to use vector operations.
